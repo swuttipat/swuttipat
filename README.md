@@ -25,7 +25,7 @@ Three projects that collect, process and publish on a schedule, with no manual s
 |---|---|---|
 | **[flight-price-tracker](https://github.com/swuttipat/flight-price-tracker)** | Tracks fares on 13 routes out of Bangkok. Answers two questions: when to book a fixed trip, and when to fly a flexible one. Collects daily at 08:00 Bangkok. | Python, GitHub Actions, Chart.js |
 | **[ecom-price-tracker](https://github.com/swuttipat/ecom-price-tracker)** | Daily competitor price and assortment tracking for probiotic supplements on Lazada Thailand. Commits each snapshot to the repo, then reports median price, promo penetration and day-on-day changes. | Python, GitHub Actions |
-| **[about-me](https://github.com/swuttipat/about-me)** | Portfolio page. One self-contained HTML file with no external requests, hosted on GitHub Pages. | HTML, CSS, JavaScript |
+| **[about-me](https://github.com/swuttipat/about-me)** | Portfolio page in English and Thai. Plain HTML, CSS and JavaScript with no build step, hosted on GitHub Pages. | HTML, CSS, JavaScript |
 
 Shopee and TikTok Shop were built and tested for the price tracker, then dropped when anti-bot
 measures blocked every free approach available. The build log in that repo records the attempts.
