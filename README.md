@@ -11,8 +11,6 @@ managed roughly 100 sellers and about 50M THB of monthly portfolio GMV as a Key 
 at Lazada Thailand. I spent close to eight years in engineering first, then moved into data
 through coursework and the projects below.
 
-I am looking for a commercial analytics, BI or insights role.
-
 **Portfolio: [swuttipat.github.io/about-me](https://swuttipat.github.io/about-me/)**
 
 ---
